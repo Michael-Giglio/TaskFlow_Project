@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow — To-Do Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <h1>✅ TaskFlow</h1>
+    </header>
+
+    <main class="container">
+        <!-- Form nuovo task -->
+        <section class="add-task">
+            <input id="taskTitle" type="text" placeholder="Nuovo task...">
+            <select id="taskCategory">
+                <option value="Lavoro">Lavoro</option>
+                <option value="Studio">Studio</option>
+                <option value="Personale">Personale</option>
+            </select>
+            <select id="taskPriority">
+                <option value="Bassa">Bassa</option>
+                <option value="Media" selected>Media</option>
+                <option value="Alta">Alta</option>
+            </select>
+            <button id="addBtn">➕ Aggiungi</button>
+        </section>
+
+        <!-- Filtri -->
+        <section class="filters">
+            <select id="filterCategory">
+                <option value="tutte">Tutte le categorie</option>
+                <option value="Lavoro">Lavoro</option>
+                <option value="Studio">Studio</option>
+                <option value="Personale">Personale</option>
+            </select>
+            <select id="filterPriority">
+                <option value="tutte">Tutte le priorità</option>
+                <option value="Bassa">Bassa</option>
+                <option value="Media">Media</option>
+                <option value="Alta">Alta</option>
+            </select>
+        </section>
+
+        <!-- Lista task -->
+        <ul id="taskList" class="task-list"></ul>
+        <!-- Lista task -->
+        <ul id="taskList" class="task-list"></ul>
+
+        <!-- Stato vuoto -->
+        <div id="emptyState" class="empty-state">
+            <p>✨ Aggiungi una task in TaskFlow per capire come funziona!</p>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>© <span id="year"></span> TaskFlow | Demo front-end</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
